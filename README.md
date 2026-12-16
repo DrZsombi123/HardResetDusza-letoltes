@@ -4,7 +4,7 @@ A Hard Reset csapat Dusza-versenyre készült fejlesztői környezete: blokkszer
 
 ## Letöltés
 
-A legfrissebb `robot.exe` a **[Releases](../../releases/latest)** oldalon található.
+A **[Releases](../../releases/latest)** oldalról töltsd le a `MineScript-IDE-….zip` fájlt, bontsd ki, és indítsd el a `robot.exe`-t. A ZIP-ben vannak a minta pályák és a felhasználói kézikönyv (`kezikonyv.pdf`) is.
 
 - Windows 10/11, x64
 - Nem kell hozzá .NET vagy más telepítés, egyetlen fájl
